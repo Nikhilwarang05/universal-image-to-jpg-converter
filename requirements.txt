@@ -1,0 +1,6 @@
+Pillow>=10.0
+pillow-heif>=0.18
+pillow-avif-plugin>=1.4
+rawpy>=0.19
+numpy>=1.24
+tkinterdnd2>=0.4
